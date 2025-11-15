@@ -126,33 +126,33 @@
 
 ### {
 
-### &nbsp; "id": 1,
+###   "id": 1,
 
-### &nbsp; "nome": "Mario Rossi",
+###   "nome": "Mario Rossi",
 
-### &nbsp; "eta": 18,
+###   "eta": 18,
 
-### &nbsp; "classe": "5D",
+###   "classe": "5D",
 
-### &nbsp; "pagella": {
+###   "pagella": {
 
-### &nbsp;   "studente\_id": 1,
+###     "studente\_id": 1,
 
-### &nbsp;   "valutazioni": \[
+###     "valutazioni": \[
 
-### &nbsp;     { "id": 1, "materia": "Italiano", "voto": 8 },
+###       { "id": 1, "materia": "Italiano", "voto": 8 },
 
-### &nbsp;     { "id": 2, "materia": "Inglese", "voto": 7 },
+###       { "id": 2, "materia": "Inglese", "voto": 7 },
 
-### &nbsp;     { "id": 3, "materia": "Matematica", "voto": 9 },
+###       { "id": 3, "materia": "Matematica", "voto": 9 },
 
-### &nbsp;     { "id": 4, "materia": "Fisica", "voto": 6 }
+###       { "id": 4, "materia": "Fisica", "voto": 6 }
 
-### &nbsp;   ],
+###     ],
 
-### &nbsp;   "media": 7.5
+###     "media": 7.5
 
-### &nbsp; }
+###   }
 
 ### }
 
@@ -198,11 +198,9 @@
 
 ### \### 🔧 Requisiti
 
-### Python 3.10+
-
-### pandas
-
-### Json
+* ### Python 3.10+
+* ### pandas
+* ### Json
 
 ### 
 
@@ -212,19 +210,13 @@
 
 ### │── main.py
 
-### │
-
 ### │── studente.py
 
 ### │── pagella.py
 
 ### │── valutazione.py
 
-### │
-
 ### │── dati.json
-
-### │ 
 
 ### │── README.md
 
